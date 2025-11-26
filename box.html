@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>box name</title>
+    <style type="text/css">
+        .item{
+            display: grid;
+            grid-template-columns: 56px 1fr 120px;
+            align-items: center;
+            gap:10px;
+            padding: 12px 14px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .item:last-child{
+            border-bottom: 0;
+        }
+        .rank{
+            font-weight: 700;
+            color: #333;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap:8px;
+        }
+        .flag{
+            font-size: 18px;
+        }
+        .name{
+            font-weight: 700px;
+            font-size: 15px;
+
+        }
+        .stars{
+      --rating:70%; /* ubah ini per item mis. 80% */
+      position:relative;
+      font-size:18px;
+      letter-spacing:6px; /* memberi jarak antar 'bintang' */
+      width:120px;
+      height:22px;
+      line-height:22px;
+    }
+    .stars .base,
+    .stars .fill{
+      position:absolute;
+      left:0; top:0;
+      white-space:nowrap;
+    }
+    .stars .base{
+      color:var(--star-gray);
+      z-index:1;
+    }
+    .stars .fill{
+      color:var(--star-gold);
+      overflow:hidden;
+      width:var(--rating); /* lebar sesuai rating */
+      z-index:2;
+    }
+
+    /* small responsive tweak */
+    @media (max-width:520px){
+      .item{grid-template-columns:46px 1fr 110px;padding:10px;}
+      .stars{font-size:16px}
+    }
+    </style>
+</head>
+<body>
+
+    <header class="head">
+           
+    </header>
+
+    <div class="paragraf1"><h1>ida ne mak ami nia lista boxista ativu sira</h1></div>
+     <div class="item">
+        <div class="rank"><span>#1</span><span class="flag">🇹🇱</span></div>
+        <div>
+          <div class="name"><a href="profile.html">rolly romero(anauu)</a></div>
+        </div>
+        <div>
+          <div class="stars" style="--rating:60%;">
+            <div class="base">★★★★★</div>
+            <div class="fill">★★★★★</div>
+          </div>
+        </div>
+      </div>
+        
+    
+
+</body>
+</html>
